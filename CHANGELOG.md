@@ -1,0 +1,11 @@
+# Changelog
+
+All notable changes to `hitechcloud/payconnect-laravel` are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## [0.1.0] - 2026-12-27
+
+### Added
+- Service provider with auto-discovery, configuration file `config/hitechcloud-payconnect.php` and `HiTechCloudPayconnect` facade.
+- Artisan commands `hitechcloud:payconnect:ping` and `hitechcloud:payconnect:endpoints` (7 endpoints).
+- Webhook signature middleware `hitechcloud.payconnect.webhook`.
+- Support for Laravel 10, 11 and 12 on PHP 8.2+.
